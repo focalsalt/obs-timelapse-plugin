@@ -112,6 +112,9 @@ build() {
 
   log_group "Configuring ${product_name}..."
   cmake -S ${project_root} ${cmake_args}
+  # TEMP-DIAG: remove after macOS deployment-target conflict is fixed
+  env | grep -i -E "DEPLOYMENT|SDKROOT" || true
+  grep -i -E "DEPLOYMENT_TARGET|OSX_SYSROOT|OSX_ARCH" build_macos/CMakeCache.txt || true
 
   log_group "Building ${product_name}..."
   run_xcodebuild() {
