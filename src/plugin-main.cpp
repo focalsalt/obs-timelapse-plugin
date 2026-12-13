@@ -307,8 +307,8 @@ class TimelapseDock : public QWidget {
 			status_->setText(T("NoFfmpeg").arg(session_dir_));
 			return;
 		}
-		// The video lives next to (outside) the frame folder: <folder>/<name>_timelaspe.mp4
-		const QString out = QDir(folder_->text()).filePath(session_name_ + "_timelaspe.mp4");
+		// The video lives next to (outside) the frame folder: <folder>/<name>_timelapse.mp4
+		const QString out = QDir(folder_->text()).filePath(session_name_ + "_timelapse.mp4");
 		const QStringList args{"-y",
 				       "-framerate",
 				       QString::number(fps_->value()),

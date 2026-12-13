@@ -7,7 +7,7 @@ An OBS Studio plugin that records a time-lapse of your canvas: it captures one f
 - A **Timelapse** dock with interval (seconds), output FPS and output folder settings.
 - Captures the OBS program output as `frame_000001.png`, `frame_000002.png`, ...
 - If OBS is recording when you press **Start**, the frame folder is named after the OBS recording file; otherwise a timestamp is used.
-- **Stop & Render** builds `<name>_timelaspe.mp4` next to (outside) the frame folder, then deletes the frames and the folder. If rendering fails, the frames are kept.
+- **Stop & Render** builds `<name>_timelapse.mp4` next to (outside) the frame folder, then deletes the frames and the folder. If rendering fails, the frames are kept.
 - UI translated into: en-US, zh-TW, zh-CN, ja-JP, ko-KR, de-DE, fr-FR, es-ES, pt-BR, ru-RU. Non-English translations are unreviewed by native speakers.
 
 ## Install
